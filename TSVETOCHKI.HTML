@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@clr/icons@4.0.0/clr-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@clr/icons@4.0.0/clr-icons.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="tsvetochki.css" />
+    <title>plantify</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-nav">
+                <p class="nav-link">Магазин</p>
+                <p class="nav-link">Удобрение</p>
+                <p class="nav-link">Контакты</p>
+            </div>
+
+            <div class="logo-container">
+                <img src="logo.png" id="img" alt="Logo">
+            </div>
+
+            <div class="header-icons">
+                <clr-icon shape="shopping-cart"></clr-icon>
+                <clr-icon shape="user"></clr-icon>
+                <clr-icon shape="search"></clr-icon>
+            </div>
+            <div class="mobile-menu">
+                <img src="1.png" id="img_foto" alt="Menu">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-content">
+            <div class="intro">
+                <section class="intro-text">
+                    <h1>Счастье расцветает изнутри</h1>
+                    <p>У нас вы найдёте любой букет, который понравится вашим близким и друзьям</p>
+                    <button class="intro-button">Покупай сейчас</button>
+                </section>
+            </div>
+
+            <section class="products-section">
+                <div class="products-layout">
+                    
+                    <div class="products-small-column">
+                        <div class="product-small-card">
+                            <h3>Новый</h3>
+                            <img src="1.png" class="product-new-image" alt="Новый">
+                        </div>
+
+                        <div class="product-small-card">
+                            <h3 class="popular-label">Популярные</h3>
+                            <img src="2.png" class="product-popular-image" alt="Популярные">
+                            <div class="decorative-dots"></div>
+                        </div>
+                    </div>
+
+                    <div class="product-featured">
+                        <h3>Рекомендуемые</h3>
+                        <img src="3.png" class="product-featured-image" alt="Рекомендуемые">
+                        <div class="product-gradient"></div>
+                        <h2>Цветок антуриума</h2>
+                        <button class="details-button">Подробнее</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

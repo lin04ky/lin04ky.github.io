@@ -1,0 +1,324 @@
+body {
+    background-color: #004f44;
+    color: #ffffff;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.header-nav {
+    margin-left: 90px;
+    flex: 3;
+}
+
+.nav-link {
+    display: inline; /*ссылки идут в строку друг за другом*/
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    padding-right: 40px;
+}
+
+.logo-container {
+    flex: 2;
+}
+
+#img {
+    width: 115px;
+    height: 110px;
+}
+
+.header-icons {
+    margin-right: 100px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+.main-content {
+    gap: 20px;
+    display: flex;
+    margin-left: 90px;
+}
+
+.intro {
+    flex: 2;
+}
+
+h1 {
+    width: 409px;
+    height: 200px;
+    font-weight: 700;
+    font-size: 75px;
+    line-height: 70px;
+    letter-spacing: 1.5px;/*увеличенный межбуквенный интервал*/
+}
+
+p {
+    width: 355px;
+    height: 55px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.3px; 
+}
+
+.intro-button {
+    color: #004f44;
+    padding: 10px 15px;
+    margin: 15px auto;
+    width: 150px;
+    height: 60px;
+}
+
+.products-layout {
+    justify-content: flex-end; /*прижимает дочерние блоки к правому краю*/
+    flex: 2;
+    position: relative; /*позиционироваться относительно блока*/
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+    right: 100px;
+}
+
+h3 {
+    background: #004F44;
+    position: absolute;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 10px;
+    z-index: 2; /* уровень наложения элемента*/
+}
+
+.products-small-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+}
+
+.product-featured {
+    flex: 2;
+    margin: auto;
+}
+
+.product-new-image {
+    margin-left: -15px;
+    width: 210px;
+    height: 250px;
+    display: block;
+}
+
+.product-popular-image {
+    position: relative;
+    margin-left: -15px;
+    width: 210px;
+    height: 280px;
+    display: block;
+    z-index: 1;
+}
+
+.decorative-dots {
+    position: absolute;
+    z-index: 0;
+    width: 110px;
+    height: 110px;
+    margin-top: -90px;
+    margin-left: -54px;
+    background-color: transparent;
+    background-image: radial-gradient(circle, #C4C4C4 1.5px, transparent 1.5px); /*рисуем одну точку: радиальный градиент от серого в центре радиусом 1.5px, дальше прозрачный*/
+    background-size: 10px 10px;
+    background-position: 2px 2px;
+}
+
+.product-gradient {
+    position: absolute;
+    top: 245px;
+    left: 200px;
+    width: 395px;
+    height: 290px;
+    background: linear-gradient(178.62deg, rgba(46, 64, 61, 0) 25.35%, #234A45);
+}
+
+.product-featured-image {
+    width: 390px;
+    height: 535px;
+    margin-left: -15px;
+    display: block;
+}
+
+.details-button {
+    border: none;
+    width: 300px;
+    height: 50px;
+    background-color: #fff;
+    color: #004f44;
+    font-size: 12px;
+    letter-spacing: 3.2px;
+    position: absolute;
+    top: 470px;
+    margin-left: 35px;
+    font-weight: 700;
+}
+
+h2 {
+    margin-left: 35px;
+    width: 275px;
+    height: 45px;
+    top: 385px;
+    font-weight: 700;
+    font-size: 28px;
+    position: absolute;
+    color: #fff;
+}
+
+@media (max-width: 1024px) {
+    .main-content {
+        display: flex;
+        flex-flow: row-reverse wrap; /*элементы идут справа налево */
+    }
+
+    .mobile-menu {
+        display: none;
+    }
+
+    .nav-link {
+        margin-left: -12px;
+    }
+
+    .intro {
+        margin-top: 30px;
+        order: 2; /*визуальный порядок элементов внутри контейнера*/
+    }
+
+    h1 {
+        width: 725px;
+        height: 145px;
+        font-weight: 700;
+        font-size: 70px;
+        line-height: 70px;
+        letter-spacing: 1.5px;
+        margin-right: 50px;
+        text-align: center;
+    }
+
+    p {
+        text-align: left;
+        margin-left: 190px;
+        font-size: 18px;
+    }
+
+    .intro-button {
+        margin: 35px 0 20px 105px;
+        width: 485px;
+        height: 90px;
+        font-size: 36px;
+    }
+
+.products-layout {
+        margin-top: 35px;
+        order: 1;
+    }
+}
+
+@media (max-width: 428px) {
+    .header-nav, .header-icons, h2 {
+        display: none;
+    }
+
+    .logo-container {
+        flex: 1;
+        order: 1;
+        margin-left: 60px;
+        margin-top: 10px;
+    }
+
+    #img_q {
+        width: 155px;
+        height: 150px;
+    }
+
+    .mobile-menu {
+        order: 2;
+        display: flex;
+        margin-left: 400px;
+        margin-top: 10px;
+    }
+
+    #img_foto {
+        width: 30px;
+        height: 25px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+        gap: 30px;
+    }
+
+    .intro {
+        width: 100%;
+        margin-top: auto;
+    }
+
+    h1 {
+        width: 650px;
+        height: 100px;
+        font-weight: 700;
+        font-size: 55px;
+        line-height: 120px;
+        text-align: left;
+        margin-left: 40px;
+    }
+
+    p {
+        width: 520px;
+        height: 60px;
+        margin-left: 40px;
+        font-weight: 400;
+        font-size: 35px;
+        line-height: 50px;
+        letter-spacing: 0.3px;
+        text-align: left;
+        padding-bottom: 90px;
+        padding-top: 120px;
+    }
+
+    .intro-button {
+        width: 570px;
+        height: 100px;
+        margin-left: 45px;
+        font-weight: 400;
+        font-size: 40px;
+    }
+
+    .products-layout {
+        margin-top: 60px;
+        display: flex;
+        left: 60px;
+    }
+
+    h3 {
+        font-weight: 900;
+        font-size: 20px;
+        padding: 13px 17px;
+    }
+
+    .details-button {
+        border: none;
+        width: 295px;
+        height: 45px;
+        font-size: 25px;
+        padding: 10px 10px;
+    }
+}
